@@ -1,0 +1,1 @@
+tvær buxur löbbuðu yfir veg, svo kom bíll og keyrði yfir einar buxurnar. Þá öskraði hin buxan "Lífið er stutt, buxur". hahahahahha
