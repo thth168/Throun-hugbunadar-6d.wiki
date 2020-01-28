@@ -2,7 +2,8 @@ Welcome to the Throun-hugbunadar-2d wiki!
 
 Features: 
 * Hotel pickup location
-* Filter by:
+* Chaining
+* Sía eftir:
   * Landshlutum
   * Áhugamálum
   * Dagsetningu
