@@ -1,4 +1,4 @@
-tvær buxur löbbuðu yfir veg, svo kom bíll og keyrði yfir einar buxurnar. Þá öskraði hin buxan "Lífið er stutt, buxur". hahahahahha
+Tvær buxur löbbuðu yfir veg, svo kom bíll og keyrði yfir einar buxurnar. Þá öskraði hinar buxurnar "Lífið er stutt, buxur". Hahahahahha
 
 1. Palla langar að fara í 3 daga hestaferð á austurlandinu
 2. Jóhönnu langar að fara í gullna hringinn, en vill geta verið sótt á pick-up stað í grenndinni
