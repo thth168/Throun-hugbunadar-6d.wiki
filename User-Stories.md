@@ -4,9 +4,9 @@
 2. Wilhelm is a history enthusiast and wants to go on a German guided history tour.
 3. Otto wants to splurge a lot of money on a fishing trip in the Westfjord region.
 4. Siegfried wants to go whale watching but is on a budget.
-5. Kim wan't to find a guide or a company to get here to the top of this mountain but don't have the means to contact anyone int the area.
-6. George has had a hard day being stuck in this small down and he wan't to do something calming on the town, if only there was a forum on what to do in this small town.
-7. Helga has a low budget and needs a way to see that she can do this the money she has and what the lowest prices she can get on the tours.
+5. Kim wants to find a guide or a company to get from a staring point to the top of a mountain, but doesn't have the means to contact anyone in the area.
+6. George has had a hard day being stuck in this small town and he wants to be able to do something relaxing, if only there was a forum on what to do in this small town.
+7. Helga has a low budget and needs a way to see what she will be able to afford, and what the lowest prices she can get on the tours are.
 8. Gunner is a bargen hunter and only looks for the best values for the trip, he need to see if there are any discounts on trips in the area.
 9. Paul wants to be able to go on a 3 day horse trip on the east-coast.
 10. Johanna wants to do the golden circle, but wants to be able to be picked-up in a nearby location.
