@@ -16,3 +16,8 @@
 14. As a hotel manager, I want to be able to get information about hotel pickup trips, so I can recommend trips to customers
 15. As a travel agency, I want to be able to get information about trips that can be linked together, to make better package deals.
 16. As a traveller, I want to be able to search for trips in the southern region, so I can go see gullfoss
+
+## second draft
+1. As a traveler, I want to be filter my search by criteria.
+2. As a traveler, I want to be able to be picked up in a nearby location.
+3. As a group, we want to be able to be seated together in the group.
