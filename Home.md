@@ -8,7 +8,7 @@ Welcome to the Throun-hugbunadar-2d wiki!
 |Þröstur:|[Link](https://github.com/thth168/Throun-hugbunadar-6d/wiki/User-Stories-(Þröstur))|
 
 Inline-style: 
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+![alt text](https://static.thenounproject.com/png/1213168-200.png "Logo Title Text 1")
 
 Reference-style: 
 ![alt text][logo]
