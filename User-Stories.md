@@ -6,9 +6,9 @@
 4. Siegfried wants to go whale watching but is on a budget.
 5. Kim wants to find a guide or a company to get from a staring point to the top of a mountain, but doesn't have the means to contact anyone in the area.
 6. George has had a hard day being stuck in this small town and he wants to be able to do something relaxing, if only there was a forum on what to do in this small town.
-7. Helga has a low budget and needs a way to see what she will be able to afford, and what the lowest prices she can get on the tours are.
-8. Gunner is a bargen hunter and only looks for the best values for the trip, he need to see if there are any discounts on trips in the area.
-9. Paul wants to be able to go on a 3 day horse trip on the east-coast.
+7. Helga has a low budget and needs a way to see what she will be able to afford, and what the lowest prices she can get on tours are.
+8. Gunner is a bargain hunter and only looks for the best values for a trip, he needs a way to see if there are any discounts on trips in the area.
+9. Paul wants to be able to go on a 3 day horse trip on the east coast.
 10. Johanna wants to do the golden circle, but wants to be able to be picked-up in a nearby location.
 11. John loves being outdoors and wants to go on a day trip, but he wants to be able to read only the outdoor activiy trips and select from them.
 12. Pauline is thinking about going on a daytrip, but she has many hobbies and wants to be able to select a trip based on what she likes/wants to do.
