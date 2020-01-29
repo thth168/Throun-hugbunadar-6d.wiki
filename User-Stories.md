@@ -1,5 +1,7 @@
 _**Somebody once told me the world is gonna roll me...**_
+
 Tvær buxur löbbuðu yfir veg, svo kom bíll og keyrði yfir einar buxurnar. Þá öskraði hinar buxurnar "Lífið er stutt, buxur". Hahahahahha
+
 _**all your base are belong to us**_
 
 1. Günther is a huge fan of heavy metal music and wants to go to as many concerts in 3 days as he possibly can.
