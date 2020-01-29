@@ -6,6 +6,6 @@
 ### Operator
 1. As a Operator, I want to be able to go trough canceled trips and get info about them. 
 2. As a Operator, I want to be able to change seating's for the group.
-3. As a Operator, I want to be able to change time space of the tours.
-4. As a Operator, I want to be able to add tours.
+3. As a Operator, I want to be able to notify the Travelers about updated information.
+4. As a Operator, I want to be able to add/delete tours.
 ### System admin
