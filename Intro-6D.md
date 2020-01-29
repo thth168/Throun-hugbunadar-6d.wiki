@@ -1,4 +1,4 @@
-Welcome to the Throun-hugbunadar-2d wiki!
+Welcome to the Throun-hugbunadar-6d wiki!
 
 Features: 
 * Hotel pickup location
