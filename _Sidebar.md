@@ -1,7 +1,7 @@
 Week one
 Work Load:
 
-Mikki: //
-Helga: //
-Styrmir: // 
-Þröstur: //
+Mikki: //  
+Helga: //  
+Styrmir: //  
+Þröstur: //  
