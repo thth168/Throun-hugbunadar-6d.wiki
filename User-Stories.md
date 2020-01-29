@@ -1,4 +1,4 @@
-# User stories
+## First draft
 
 1. Günther is a huge fan of heavy metal music and wants to go to as many concerts in 3 days as he possibly can.
 2. Wilhelm is a history enthusiast and wants to go on a German guided history tour.
