@@ -8,10 +8,11 @@
 7. Helga has a low budget and needs a way to see that she can do this the money she has and what the lowest prices she can get on the tours.
 8. Gunner is a bargen hunter and only looks for the best values for the trip, he need to see if there are any discounts on trips in the area.
 
-9. Palla langar að fara í 3 daga hestaferð á austurlandinu
-10. Jóhönnu langar að fara í gullna hringinn, en vill geta verið sótt á pick-up stað í grenndinni
-11. Jón er mikill útivistarkappi og langar að fara í dagsferð, en vill geta flétt í gegnum útivistaferðirnar og      lesið sig til um þær
-12. Pálína er að íhuga að fara í dagsferð út á land, en hefur mikið af hobbý-um. Pálína vill geta valið hvernig ferðin á að vera útfrá áhugamálum
+9. Paul wants to be able to go on a 3 day horse trip on the east-coast.
+10. Johanna wants to do the golden circle, but wants to be able to be picked-up in a nearby location.
+11. John loves being outdoors and wants to go on a day trip, but he wants to be able to read only the outdoor activiy trips and select from them.
+12. Pauline is thinking about going on a daytrip, but she has many hobbies and wants to be able to select a trip based on what she likes/wants to do.
+
 
 13. Sem túristi, þá vil ég geta síað eftir tungumálum, svo ég skilji hvað er í gangi
 14. Sem hótelstjóri, þá vil ég geta fengið upplýsingar um hotel pickup, svo ég geti bent á ferðir fyrir gesti
