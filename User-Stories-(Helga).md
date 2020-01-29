@@ -7,7 +7,9 @@ As a traveler, I want to be able to be picked up in a nearby location.
 As a group, we want to be able to be seated together in the group.
 
 ##  Companies
-As a trip hoster, I want to be able to update information about trips we are hosting.
+As a company, I want to be able to update information about trips we are hosting.
+As a company, I want to get 
 
 ##  Admins
-As a webdirector, I want to be able to prevent hoax/illiegal operations.
+As an admin, I want to be able to prevent hoax/illiegal operations.
+As an admin, I want to be able to 
