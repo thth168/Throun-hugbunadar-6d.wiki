@@ -9,3 +9,5 @@
 3. As a Operator, I want to be able to notify the Travelers about updated information.
 4. As a Operator, I want to be able to add/delete tours.
 ### System admin
+1. As a System Admin, I want to be able to ban users.
+2. As a System Admin, I want to be able to notify companies about bad weather that's coming.
