@@ -10,4 +10,7 @@
 10. Jóhönnu langar að fara í gullna hringinn, en vill geta verið sótt á pick-up stað í grenndinni
 11. Jón er mikill útivistarkappi og langar að fara í dagsferð, en vill geta flétt í gegnum útivistaferðirnar og      lesið sig til um þær
 12. Pálína er að íhuga að fara í dagsferð út á land, en hefur mikið af hobbý-um. Pálína vill geta valið hvernig ferðin á að vera útfrá áhugamálum
-
+13. Sem túristi, þá vil ég geta síað eftir tungumálum, svo ég skilji hvað er í gangi
+14. Sem hótelstjóri, þá vil ég geta fengið upplýsingar um hotel pickup, svo ég geti bent á ferðir fyrir gesti
+15. Sem ferðaskrifstofa, þá vil ég geta fengið upplýsingar um ferðir sem hægt er að tengja, til að geta búið til betri pakkadíla
+16. Sem ferðamaður, þá vil ég geta fengið ferðir á suðurlandi, til að geta skoðað gullfoss
