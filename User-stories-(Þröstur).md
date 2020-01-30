@@ -1,4 +1,12 @@
 ## Palli var einn í heiminum
+
+1. As a tourist I want to be able to leave a review to either express my frustrations or my gratitute
+2. As a travel agency I want to be able to read reviews to be able to choose better tours
+3. As a tourist I want to be able to find linked tours to plan a better trip
+4. 
+
+
+
 1. Sem túristi, þá vil ég geta síað eftir tungumálum, svo ég skilji hvað er í gangi
 2. Sem hótelstjóri, þá vil ég geta fengið upplýsingar um hotel pickup, svo ég geti bent á ferðir fyrir gesti
 3. Sem ferðaskrifstofa, þá vil ég geta fengið upplýsingar um ferðir sem hægt er að tengja, til að geta búið til betri pakkadíla
