@@ -1,6 +1,6 @@
-Ég heiti Mikki og ég kann ekki að fylgja fyrirmælum, yee yee
+##Afhverju erum við ennþá hér? Bara til að þjást?
 
-1. Günther is a huge fan of heavy metal music and wants to go to as many concerts in 3 days as he possibly can.
-2. Wilhelm is a history nut and wants to go on a German guided history tour.
-3. Otto wants to splurge a lot of money on a fishing trip in the Westfjord region.
-4. Siegfried wants to go whale watching but is on a budget.
+1. As a traveler, i want to be be able to sign up for updates on a particular event.
+2. As a tour operator, i want to be able to see the popularity of my tours to be able to offer more seating in the future.
+3. As a hotel manager, i want to be able to change the availability of rooms and other services.
+4. As an administrator, i want my users to know the ratings of a particular companies trips.
