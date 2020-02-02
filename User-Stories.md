@@ -18,8 +18,14 @@
 16. As a traveller, I want to be able to search for trips in the southern region, so I can go see gullfoss
 
 ## second draft
+### ???
 1. As a traveler, I want to be filter my search by criteria.
 2. As a traveler, I want to be able to be picked up in a nearby location.
 3. As a group, we want to be able to be seated together in the group.
 4. As a trip hoster, I want to be able to update information about trips we are hosting.
 5. As a webdirector, I want to be able to prevent hoax/illiegal operations.
+### Þröstur
+6. As a tourist I want to be able to leave a review to either express my frustrations or my gratitute
+7. As a travel agency I want to be able to read reviews to be able to choose better tours
+8. As a tourist I want to be able to find linked tours, so I can plan a more coherant trip
+9. As a webmaster for a hotel, I want to be able to request tours with pickup from said hotel, to increase traffic going to it.
