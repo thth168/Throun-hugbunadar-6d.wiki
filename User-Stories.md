@@ -20,18 +20,31 @@
 ## second draft
 ### Helga
 
-* As a traveler, I want to be filter my search by criteria to search for specific things.
-* As a traveler, I want to be able to be picked up in a nearby location.
-* As a group, we want to be able to be seated together in the group.
+1. As a traveler, I want to be filter my search by criteria to search for specific things.
+2. As a traveler, I want to be able to be picked up in a nearby location.
+3. As a group, we want to be able to be seated together in the group.
 
-* As a company, I want to be able to update information about trips we are hosting.
-* As a company, I want to get 
+4. As a company, I want to be able to update information about trips we are hosting.
+5. As a company, I want to get 
 
-* As an admin, I want to be able to prevent hoax/illiegal operations.
-* As an admin, I want to be able to 
+6. As an admin, I want to be able to prevent hoax/illiegal operations.
+7. As an admin, I want to be able to 
 
 ### Þröstur
-6. As a tourist I want to be able to leave a review to either express my frustrations or my gratitute
-7. As a travel agency I want to be able to read reviews to be able to choose better tours
-8. As a tourist I want to be able to find linked tours, so I can plan a more coherant trip
-9. As a webmaster for a hotel, I want to be able to request tours with pickup from said hotel, to increase traffic going to it.
+8. As a tourist I want to be able to leave a review to either express my frustrations or my gratitude
+9. As a travel agency I want to be able to read reviews to be able to choose better tours
+10. As a tourist I want to be able to find linked tours, so I can plan a more coherent trip
+11. As a webmaster for a hotel, I want to be able to request tours with pickup from said hotel, to increase traffic going to it.
+
+### Styrmir 
+
+12. As a Tourist, I want to be able to cancel trips with a short notice to prevent a mix around with the company.
+13. As a Tourist, I want to see if there are any unique events happening in the area, to experience the vibes of the locals. 
+
+14. As a Operator, I want to be able to go trough canceled trips and get info about them to see they they canceled . 
+15. As a Operator, I want to be able to change seating's for the group to get families and groups close to one another.
+16. As a Operator, I want to be able to notify the Travelers about updated information if anything changes regarding the trip.
+17. As a Operator, I want to be able to add/delete tours, based on if the company whats to add more or stop a tour as there is not a guide to guide the tour.
+
+18. As a System Admin, I want to be able to ban users if they are making trouble on the site.
+19. As a System Admin, I want to be able to notify companies about bad weather that's coming to prevent them from going on trips that could cause the travelers to get in danger.
