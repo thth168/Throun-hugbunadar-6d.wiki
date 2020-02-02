@@ -50,3 +50,9 @@
 
 18. As a System Admin, I want to be able to ban users if they are making trouble on the site.
 19. As a System Admin, I want to be able to notify companies about bad weather that's coming to prevent them from going on trips that could cause the travelers to get in danger.
+
+### Mikki
+20. As a traveler, i want to be be able to sign up for updates on a particular event.
+21. As a tour operator, i want to be able to see the popularity of my tours to be able to offer more seating in the future.
+22. As a hotel manager, i want to be able to change the availability of rooms and other services.
+23. As an administrator, i want my users to know the ratings of a particular companies trips.
