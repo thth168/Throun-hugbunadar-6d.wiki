@@ -20,15 +20,17 @@
 ## second draft
 ### Helga
 
-1. As a traveler, I want to be filter my search by criteria to search for specific things.
-2. As a traveler, I want to be able to be picked up in a nearby location.
-3. As a group, we want to be able to be seated together in the group.
+1. As a traveler, I want to be able to filter my search by criteria to search for specific things like prices or hobbies.
 
-4. As a company, I want to be able to update information about trips we are hosting.
-5. As a company, I want to get 
+2. As a traveler, I want to be able to be picked up in a nearby location in case I don't have a car.
 
-6. As an admin, I want to be able to prevent hoax/illiegal operations.
-7. As an admin, I want to be able to 
+3. As a group, we want to be able to be seated together in the group so we know where everybody are.
+
+4. As a company, I want to be able to update information about trips we are hosting so admins and travelers won't be dissatisfied when what they book has been changed unnoticed.
+
+
+6. As an admin, I want to be able to prevent hoax/illiegal operations so traveler feel save booking through the website and the companies selling their trips will not have to worry about information getting stolen.
+
 
 ### Þröstur
 8. As a tourist I want to be able to leave a review to either express my frustrations or my gratitude
