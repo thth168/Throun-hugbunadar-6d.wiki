@@ -7,7 +7,11 @@ Welcome to the Throun-hugbunadar-2d wiki!
   </tr>
   <tr>
     <td>User Stories</td>
+    <td>[Link](https://github.com/thth168/Throun-hugbunadar- 6d/wiki/User-Stories)</td>
+  </tr>
+  <tr>
     <td>Poker Cards</td>
+    <td>[Link](https://github.com/thth168/Throun-hugbunadar-6d/wiki/Poker-Cards)</td>
   </tr>
 </table>
 
