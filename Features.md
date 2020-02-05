@@ -16,13 +16,22 @@
    <li>
        <p>Company</p>
        <ul>
-          <li></li>
+          <li>Update info about trips</li>
+          <li>Read reviews</li>
+          <li>Info about canceled tours</li>
+          <li>Change seating's for tours</li>
+          <li>Notify travelers</li>
+          <li>See popularity of tours</li>
        </ul>
    </li>
    <li>
        <p>Admin</p>
        <ul>
-          <li></li>
+          <li>Prevent hoax/illegal operations</li>
+          <li>Request tours pickup from X location</li>
+          <li>Ban users</li>
+          <li>Notify about bad weather</li>
+          <li>Fix ratings</li>
        </ul>
    </li>
 </ul>
