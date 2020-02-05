@@ -6,6 +6,10 @@ Welcome to the Throun-hugbunadar-2d wiki!
     <th>Link</th> 
   </tr>
   <tr>
+    <td>Features</td>
+    <td> <a href='https://github.com/thth168/Throun-hugbunadar- 6d/wiki/Features'>Link</a> </td>
+  </tr>
+  <tr>
     <td>User Stories</td>
     <td> <a href='https://github.com/thth168/Throun-hugbunadar- 6d/wiki/User-Stories'>Link</a> </td>
   </tr>
