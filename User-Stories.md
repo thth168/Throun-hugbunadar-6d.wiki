@@ -17,7 +17,7 @@
 15. As a travel agency, I want to be able to get information about trips that can be linked together, to make better package deals.
 16. As a traveller, I want to be able to search for trips in the southern region, so I can go see gullfoss
 
-## second draft
+## Final draft 
 ### Helga
 
 1. As a traveler, I want to be able to filter my search by criteria to search for specific things like prices or hobbies.
