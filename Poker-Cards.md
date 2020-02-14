@@ -88,99 +88,99 @@ Area for all the poker cards
   <tr>
        <td>…</td>
        <td>8</td>
-       <td>US</td>
+       <td>Sign up for updates on the trip</td>
        <td>…</td>
-       <td>ETE</td>
-       <td>…</td>
-       <td>…</td>
-       <td>…</td>
-  </tr>
-  <tr>
-       <td>…</td>
-       <td>ID</td>
-       <td>US</td>
-       <td>…</td>
-       <td>ETE</td>
+       <td>8</td>
        <td>…</td>
        <td>…</td>
        <td>…</td>
   </tr>
   <tr>
        <td>…</td>
-       <td>ID</td>
-       <td>US</td>
+       <td>9</td>
+       <td>Update info about trips</td>
        <td>…</td>
-       <td>ETE</td>
-       <td>…</td>
-       <td>…</td>
-       <td>…</td>
-  </tr>
-  <tr>
-       <td>…</td>
-       <td>ID</td>
-       <td>US</td>
-       <td>…</td>
-       <td>ETE</td>
+       <td>13</td>
        <td>…</td>
        <td>…</td>
        <td>…</td>
   </tr>
   <tr>
        <td>…</td>
-       <td>ID</td>
-       <td>US</td>
+       <td>10</td>
+       <td>Read reviews</td>
        <td>…</td>
-       <td>ETE</td>
-       <td>…</td>
-       <td>…</td>
-       <td>…</td>
-  </tr>
-  <tr>
-       <td>…</td>
-       <td>ID</td>
-       <td>US</td>
-       <td>…</td>
-       <td>ETE</td>
+       <td>1</td>
        <td>…</td>
        <td>…</td>
        <td>…</td>
   </tr>
   <tr>
        <td>…</td>
-       <td>ID</td>
-       <td>US</td>
+       <td>11</td>
+       <td>Info about canceled tours</td>
        <td>…</td>
-       <td>ETE</td>
-       <td>…</td>
-       <td>…</td>
-       <td>…</td>
-  </tr>
-  <tr>
-       <td>…</td>
-       <td>ID</td>
-       <td>US</td>
-       <td>…</td>
-       <td>ETE</td>
+       <td>2</td>
        <td>…</td>
        <td>…</td>
        <td>…</td>
   </tr>
   <tr>
        <td>…</td>
-       <td>ID</td>
-       <td>US</td>
+       <td>12</td>
+       <td>Change seating's for tours</td>
        <td>…</td>
-       <td>ETE</td>
+       <td>20</td>
        <td>…</td>
        <td>…</td>
        <td>…</td>
   </tr>
   <tr>
        <td>…</td>
-       <td>ID</td>
-       <td>US</td>
+       <td>13</td>
+       <td>See popularity of tours</td>
        <td>…</td>
-       <td>ETE</td>
+       <td>40</td>
+       <td>…</td>
+       <td>…</td>
+       <td>…</td>
+  </tr>
+  <tr>
+       <td>…</td>
+       <td>14</td>
+       <td>Prevent hoax/illegal operations</td>
+       <td>…</td>
+       <td>100</td>
+       <td>…</td>
+       <td>…</td>
+       <td>…</td>
+  </tr>
+  <tr>
+       <td>…</td>
+       <td>15</td>
+       <td>Request tours pickup from X location</td>
+       <td>…</td>
+       <td>40</td>
+       <td>…</td>
+       <td>…</td>
+       <td>…</td>
+  </tr>
+  <tr>
+       <td>…</td>
+       <td>16</td>
+       <td>Ban users</td>
+       <td>…</td>
+       <td>8</td>
+       <td>…</td>
+       <td>…</td>
+       <td>…</td>
+  </tr>
+  <tr>
+       <td>…</td>
+       <td>17</td>
+       <td>Notify about bad weather</td>
+       <td>…</td>
+       <td>5</td>
        <td>…</td>
        <td>…</td>
        <td>…</td>
