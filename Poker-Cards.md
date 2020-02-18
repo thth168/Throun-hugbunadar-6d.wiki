@@ -19,7 +19,7 @@ Area for all the poker cards
        <td>Filter searches based on criteria</td>	
        <td>1</td>	
        <td>5</td>	
-       <td>…</td>	
+       <td>1/4</td>	
        <td>…</td>
        <td>…</td>
   </tr>
@@ -29,7 +29,7 @@ Area for all the poker cards
        <td>Pick-up in a nearby location</td>
        <td>3</td>
        <td>20</td>
-       <td>…</td>
+       <td>2/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -39,7 +39,7 @@ Area for all the poker cards
        <td>Selected seating for group of travelers</td>
        <td>12</td>
        <td>20</td>
-       <td>…</td>
+       <td>2/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -49,7 +49,7 @@ Area for all the poker cards
        <td>Cancel trips</td>
        <td>9</td>
        <td>8</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -59,7 +59,7 @@ Area for all the poker cards
        <td>Unique events in the area</td>
        <td>2</td>
        <td>8</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -69,7 +69,7 @@ Area for all the poker cards
        <td>Leaving reviews</td>
        <td>4</td>
        <td>5</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -79,7 +79,7 @@ Area for all the poker cards
        <td>Find linked tours</td>
        <td>14</td>
        <td>20</td>
-       <td>…</td>
+       <td>3/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -89,7 +89,7 @@ Area for all the poker cards
        <td>Sign up for updates on the trip</td>
        <td>7</td>
        <td>8</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -99,7 +99,7 @@ Area for all the poker cards
        <td>Update info about trips</td>
        <td>6</td>
        <td>13</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -109,7 +109,7 @@ Area for all the poker cards
        <td>Read reviews</td>
        <td>5</td>
        <td>1</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -119,7 +119,7 @@ Area for all the poker cards
        <td>Info about canceled tours</td>
        <td>10</td>
        <td>2</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -129,7 +129,7 @@ Area for all the poker cards
        <td>Change seating's for tours</td>
        <td>13</td>
        <td>20</td>
-       <td>…</td>
+       <td>2/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -139,7 +139,7 @@ Area for all the poker cards
        <td>See popularity of tours</td>
        <td>11</td>
        <td>40</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -149,7 +149,7 @@ Area for all the poker cards
        <td>Prevent hoax/illegal operations</td>
        <td>17</td>
        <td>100</td>
-       <td>…</td>
+       <td>3/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -159,7 +159,7 @@ Area for all the poker cards
        <td>Request tours pickup from X location</td>
        <td>15</td>
        <td>40</td>
-       <td>…</td>
+       <td>2/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -169,7 +169,7 @@ Area for all the poker cards
        <td>Ban users</td>
        <td>16</td>
        <td>8</td>
-       <td>…</td>
+       <td>2/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
@@ -179,7 +179,7 @@ Area for all the poker cards
        <td>Notify about bad weather</td>
        <td>8</td>
        <td>5</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
        <td>…</td>
   </tr>
