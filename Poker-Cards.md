@@ -2,8 +2,6 @@ Area for all the poker cards
 
 <img src="https://lh3.googleusercontent.com/proxy/20CNz6oHQaFpFwc5JACVK15iU6_MEZax1kGYVyytupYy9f20L-U-2ZgFPJV9DmpJqY5gCftz7gM_UUxSOEuwGfa6E3_N7oGkr3sUPNH49lqEgP-oYagWJ49VFfFijB8bHJm_FE7w0ItEUls">
 
-<img src="https://www.praxisframework.org/images/planning-poker-cards.png">
-
 <table style="width:100%">
   <tr>
        <td>Sprint</td>	
@@ -79,7 +77,7 @@ Area for all the poker cards
        <td>0</td>
        <td>7</td>
        <td>Find linked tours</td>
-       <td>…</td>
+       <td>14</td>
        <td>20</td>
        <td>…</td>
        <td>…</td>
@@ -159,7 +157,7 @@ Area for all the poker cards
        <td>0</td>
        <td>15</td>
        <td>Request tours pickup from X location</td>
-       <td>…</td>
+       <td>15</td>
        <td>40</td>
        <td>…</td>
        <td>…</td>
