@@ -19,7 +19,7 @@ Area for all the poker cards
        <td>0</td>	
        <td>1</td>	
        <td>Filter searches based on criteria</td>	
-       <td>…</td>	
+       <td>1</td>	
        <td>5</td>	
        <td>…</td>	
        <td>…</td>
@@ -29,7 +29,7 @@ Area for all the poker cards
        <td>0</td>
        <td>2</td>
        <td>Pick-up in a nearby location</td>
-       <td>…</td>
+       <td>3</td>
        <td>20</td>
        <td>…</td>
        <td>…</td>
@@ -59,7 +59,7 @@ Area for all the poker cards
        <td>0</td>
        <td>5</td>
        <td>Unique events in the area</td>
-       <td>…</td>
+       <td>2</td>
        <td>8</td>
        <td>…</td>
        <td>…</td>
@@ -69,7 +69,7 @@ Area for all the poker cards
        <td>0</td>
        <td>6</td>
        <td>Leaving reviews</td>
-       <td>…</td>
+       <td>4</td>
        <td>5</td>
        <td>…</td>
        <td>…</td>
@@ -89,7 +89,7 @@ Area for all the poker cards
        <td>0</td>
        <td>8</td>
        <td>Sign up for updates on the trip</td>
-       <td>…</td>
+       <td>7</td>
        <td>8</td>
        <td>…</td>
        <td>…</td>
@@ -99,7 +99,7 @@ Area for all the poker cards
        <td>0</td>
        <td>9</td>
        <td>Update info about trips</td>
-       <td>…</td>
+       <td>6</td>
        <td>13</td>
        <td>…</td>
        <td>…</td>
@@ -109,7 +109,7 @@ Area for all the poker cards
        <td>0</td>
        <td>10</td>
        <td>Read reviews</td>
-       <td>…</td>
+       <td>5</td>
        <td>1</td>
        <td>…</td>
        <td>…</td>
@@ -149,7 +149,7 @@ Area for all the poker cards
        <td>0</td>
        <td>14</td>
        <td>Prevent hoax/illegal operations</td>
-       <td>…</td>
+       <td>17</td>
        <td>100</td>
        <td>…</td>
        <td>…</td>
@@ -169,7 +169,7 @@ Area for all the poker cards
        <td>0</td>
        <td>16</td>
        <td>Ban users</td>
-       <td>…</td>
+       <td>16</td>
        <td>8</td>
        <td>…</td>
        <td>…</td>
@@ -179,7 +179,7 @@ Area for all the poker cards
        <td>0</td>
        <td>17</td>
        <td>Notify about bad weather</td>
-       <td>…</td>
+       <td>8</td>
        <td>5</td>
        <td>…</td>
        <td>…</td>
