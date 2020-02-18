@@ -56,7 +56,7 @@ Area for all the poker cards
        <td>…</td>
   </tr>
   <tr>
-       <td>…</td>
+       <td>0</td>
        <td>5</td>
        <td>Unique events in the area</td>
        <td>…</td>
