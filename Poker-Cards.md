@@ -9,8 +9,8 @@ Area for all the poker cards
        <td>Sprint</td>	
        <td>User Story</td> 
        <td>ID</td>	
-       <td>User Story</td>	
        <td>Priority</td>	
+       <td>Difficulty</td>	
        <td>Estimated Team Effort</td>	
        <td>Actual Team Effort</td>	
        <td>Done?</td>
