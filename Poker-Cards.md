@@ -39,7 +39,7 @@ Area for all the poker cards
        <td>0</td>
        <td>3</td>
        <td>Selected seating for group of travelers</td>
-       <td>…</td>
+       <td>12</td>
        <td>20</td>
        <td>…</td>
        <td>…</td>
@@ -49,7 +49,7 @@ Area for all the poker cards
        <td>0</td>
        <td>4</td>
        <td>Cancel trips</td>
-       <td>…</td>
+       <td>9</td>
        <td>8</td>
        <td>…</td>
        <td>…</td>
@@ -119,7 +119,7 @@ Area for all the poker cards
        <td>0</td>
        <td>11</td>
        <td>Info about canceled tours</td>
-       <td>…</td>
+       <td>10</td>
        <td>2</td>
        <td>…</td>
        <td>…</td>
@@ -129,7 +129,7 @@ Area for all the poker cards
        <td>0</td>
        <td>12</td>
        <td>Change seating's for tours</td>
-       <td>…</td>
+       <td>13</td>
        <td>20</td>
        <td>…</td>
        <td>…</td>
@@ -139,7 +139,7 @@ Area for all the poker cards
        <td>0</td>
        <td>13</td>
        <td>See popularity of tours</td>
-       <td>…</td>
+       <td>11</td>
        <td>40</td>
        <td>…</td>
        <td>…</td>
