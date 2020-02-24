@@ -17,6 +17,10 @@ Welcome to the Throun-hugbunadar-2d wiki!
     <td>Poker Cards</td>
     <td> <a href='https://github.com/thth168/Throun-hugbunadar-6d/wiki/Poker-Cards'>Link</a> </td>
   </tr>
+  <tr>
+    <td>Domain Model</td>
+    <td> <a href='https://github.com/thth168/Throun-hugbunadar-6d/wiki/Domain-Model'>Link</a> </td>
+  </tr>
 </table>
 
 |  Name  |  UserStories <img src="https://static.thenounproject.com/png/1213168-200.png" alt="drawing" width="25"/> |Current Work|
