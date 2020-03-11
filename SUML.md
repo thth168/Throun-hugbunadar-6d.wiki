@@ -2,7 +2,7 @@ Draft 1: <br>
 <img src="https://notendur.hi.is/~sot13/HI/Vor%202020/Þróun%20hugbúnaðar/UML.png">
 
 Customer Draft 1: <br>
-<img src="https://notendur.hi.is/~sot13/HI/Vor%202020/Þróun%20hugbúnaðar/UML-1-Page-2.PNG">
+<img src="https://notendur.hi.is/~sot13/HI/Vor%202020/Þróun%20hugbúnaðar/UML-1-Page-2.png">
 
 Agency Draft 1: <br>
-<img src="https://notendur.hi.is/~sot13/HI/Vor%202020/Þróun%20hugbúnaðar/UML-1-Page-3.PNG">
+<img src="https://notendur.hi.is/~sot13/HI/Vor%202020/Þróun%20hugbúnaðar/UML-1-Page-3.png">
