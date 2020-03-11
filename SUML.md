@@ -1,2 +1,5 @@
-Draft 1:
+Draft 1: <br>
 <img src="https://notendur.hi.is/~sot13/HI/Vor%202020/Þróun%20hugbúnaðar/UML.png">
+
+Customer Draft 1: <br>
+<img src="https://notendur.hi.is/~sot13/HI/Vor%202020/Þróun%20hugbúnaðar/UML-1.PNG">
