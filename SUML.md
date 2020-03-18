@@ -1,3 +1,6 @@
+Draft 2: <br>
+<img src="https://notendur.hi.is/~sot13/HI/Vor%202020/Þróun%20hugbúnaðar/UML-1-Page-4-Page-5.png">
+
 Draft 1: <br>
 <img src="https://notendur.hi.is/~sot13/HI/Vor%202020/Þróun%20hugbúnaðar/UML.png">
 
