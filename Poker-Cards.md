@@ -51,7 +51,7 @@ Area for all the poker cards
        <td>8</td>
        <td>1/4</td>
        <td>1/4</td>
-       <td>…</td>
+       <td>X</td>
   </tr>
   <tr>
        <td>0</td>
@@ -60,8 +60,8 @@ Area for all the poker cards
        <td>2</td>
        <td>8</td>
        <td>1/4</td>
-       <td>…</td>
-       <td>…</td>
+       <td>1/4</td>
+       <td>X</td>
   </tr>
   <tr>
        <td>0</td>
@@ -70,8 +70,8 @@ Area for all the poker cards
        <td>4</td>
        <td>5</td>
        <td>1/4</td>
-       <td>…</td>
-       <td>…</td>
+       <td>1/4</td>
+       <td>X</td>
   </tr>
   <tr>
        <td>0</td>
@@ -90,8 +90,8 @@ Area for all the poker cards
        <td>7</td>
        <td>8</td>
        <td>1/4</td>
-       <td>…</td>
-       <td>…</td>
+       <td>1/4</td>
+       <td>Mostly</td>
   </tr>
   <tr>
        <td>0</td>
@@ -100,8 +100,8 @@ Area for all the poker cards
        <td>6</td>
        <td>13</td>
        <td>1/4</td>
-       <td>…</td>
-       <td>…</td>
+       <td>1/4</td>
+       <td>X</td>
   </tr>
   <tr>
        <td>0</td>
@@ -111,7 +111,7 @@ Area for all the poker cards
        <td>1</td>
        <td>1/4</td>
        <td>1/4</td>
-       <td>…</td>
+       <td>X</td>
   </tr>
   <tr>
        <td>0</td>
@@ -120,8 +120,8 @@ Area for all the poker cards
        <td>10</td>
        <td>2</td>
        <td>1/4</td>
-       <td>…</td>
-       <td>…</td>
+       <td>1/4</td>
+       <td>Mostly</td>
   </tr>
   <tr>
        <td>0</td>
@@ -141,7 +141,7 @@ Area for all the poker cards
        <td>40</td>
        <td>1/4</td>
        <td>1/4</td>
-       <td>…</td>
+       <td>X</td>
   </tr>
   <tr>
        <td>0</td>
@@ -171,7 +171,7 @@ Area for all the poker cards
        <td>8</td>
        <td>2/4</td>
        <td>1/4</td>
-       <td>…</td>
+       <td>X</td>
   </tr>
   <tr>
        <td>0</td>
