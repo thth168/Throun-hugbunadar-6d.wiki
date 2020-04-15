@@ -20,8 +20,8 @@ Area for all the poker cards
        <td>1</td>	
        <td>5</td>	
        <td>1/4</td>	
-       <td>…</td>
-       <td>…</td>
+       <td>1/4</td>
+       <td>X</td>
   </tr>
   <tr>
        <td>0</td>
@@ -50,7 +50,7 @@ Area for all the poker cards
        <td>9</td>
        <td>8</td>
        <td>1/4</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
   </tr>
   <tr>
@@ -110,7 +110,7 @@ Area for all the poker cards
        <td>5</td>
        <td>1</td>
        <td>1/4</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
   </tr>
   <tr>
@@ -140,7 +140,7 @@ Area for all the poker cards
        <td>11</td>
        <td>40</td>
        <td>1/4</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
   </tr>
   <tr>
@@ -170,7 +170,7 @@ Area for all the poker cards
        <td>16</td>
        <td>8</td>
        <td>2/4</td>
-       <td>…</td>
+       <td>1/4</td>
        <td>…</td>
   </tr>
   <tr>
@@ -180,16 +180,6 @@ Area for all the poker cards
        <td>8</td>
        <td>5</td>
        <td>1/4</td>
-       <td>…</td>
-       <td>…</td>
-  </tr>
-  <tr>
-       <td>0</td>
-       <td>ID</td>
-       <td>US</td>
-       <td>…</td>
-       <td>ETE</td>
-       <td>…</td>
        <td>…</td>
        <td>…</td>
   </tr>
